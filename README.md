@@ -47,7 +47,7 @@ isabellactlemess@gmail.com
 |---|---|
 | [**Portfólio + IsA**](https://github.com/isamtbella/isamtbella.github.io) | Site pessoal trilíngue (PT/EN/ES) com chatbot próprio, a IsA · [ver online](https://isamtbella.github.io) |
 | [**IsA: API do chatbot**](https://github.com/isamtbella/isa-back) | Back-end em Node.js + Express com Google Gemini, fallback entre modelos, CORS restrito e limite por IP |
-| [**Dicionário de Mulheres Negras**](https://github.com/isamtbella/front2-programaria) | Cards com biografias e citações gerados com JavaScript · [ver online](https://isamtbella.github.io/front2-programaria) |
+| [**Dicionário de Mulheres Negras**](https://github.com/isamtbella/front2-programaria) | Cards com biografias e citações gerados com JavaScript · |
 | [**API Mulheres Inspiradoras**](https://github.com/isamtbella/programaria-back-end) + [**Front em React**](https://github.com/isamtbella/front-programaria-react) | CRUD completo com Node.js, Express e MongoDB, consumido por uma interface em React |
 
 ### 📊 Estatísticas
