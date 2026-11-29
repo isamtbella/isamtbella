@@ -7,9 +7,15 @@
 <p align="center">
   <a href="https://isamtbella.github.io"><img src="https://img.shields.io/badge/Portfólio-111111?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/isabella-carvalho-aa743a145"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:isabellactlemess@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=isabellactlemess@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="http://lattes.cnpq.br/7045107957569078"><img src="https://img.shields.io/badge/Lattes-005A9C?style=for-the-badge&logoColor=white"></a>
 </p>
+
+📧 **E-mail:** passe o mouse na caixa abaixo e clique no ícone de copiar
+
+```
+isabellactlemess@gmail.com
+```
 
 ---
 
